@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Registration</title>
+<style>
+body{
+    font-family: sans-serif;
+    background-image: url("https://images.unsplash.com/photo-1524995997946-a1c2e315a42f");
+    background-size: cover;
+    background-attachment: fixed;
+    color: white;
+}
+.container{
+    width: 60%;
+    margin: auto;
+    background: rgba(0,0,0,0.7);
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+h1{
+    text-align: center;
+}
+fieldset{
+    margin-bottom: 15px;
+    border-radius: 10px;
+    padding: 15px;
+}
+legend{
+    font-size: 16px;
+    font-weight: bold;
+    padding: 0 5px;
+}
+label{
+    display: inline-block;
+    margin-top: 8px;
+    margin-bottom: 3px;
+}
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea{
+    width: 80%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: none;
+}
+input[type="radio"],
+input[type="checkbox"]{
+    margin-right: 5px;
+}
+input[type="range"]{
+    width: 60%;
+    margin-bottom: 10px;
+}
+input[type="file"]{
+    margin-bottom: 10px;
+    color: white;
+}
+button{
+    padding: 10px 30px;
+    margin: 5px;
+    border: none;
+    background: #ff4da6;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+button:hover{
+    background: #ff1a8c;
+}
+table{
+    width: 70%;
+    margin: 20px auto;
+    background: white;
+    color: black;
+    border-collapse: collapse;
+}
+th, td{
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #aaa;
+}
+th{
+    background: #ff4da6;
+    color: white;
+}
+tr:nth-child(even){
+    background: #f2f2f2;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Student Registration Portal</h1>
+<form action="thankyou.html" method="get">
+<fieldset>
+<legend>Personal Info</legend>
+<label>First Name:</label><br>
+<input type="text" name="fname" placeholder="Enter first name" required><br>
+<label>Last Name:</label><br>
+<input type="text" name="lname" placeholder="Enter last name" required><br>
+<label>Email:</label><br>
+<input type="email" name="email" placeholder="Enter email" required><br>
+<label>Phone Number:</label><br>
+<input type="tel" name="phone" placeholder="Enter phone number"><br>
+<label>Date of Birth:</label><br>
+<input type="date" name="dob"><br>
+<label>Password:</label><br>
+<input type="password" name="password" placeholder="Set a password"><br>
+<label>Gender:</label><br>
+<input type="radio" name="gender" value="male"> Male
+<input type="radio" name="gender" value="female"> Female
+<input type="radio" name="gender" value="other"> Other<br><br>
+<label>Upload Photo:</label><br>
+<input type="file" name="photo" accept="image/*"><br>
+</fieldset>
+<fieldset>
+<legend>Academic Info</legend>
+<label>Roll Number:</label><br>
+<input type="text" name="roll" placeholder="e.g. 11106"><br>
+<label>Department:</label><br>
+<select name="dept">
+<option value="">Select Department </option>
+<option>Computer Engineering</option>
+<option>Computer Science & Engineering</option>
+<option>Mechanical Engineering</option>
+<option>Civil Engineering</option>
+</select><br>
+<label>Semester:</label><br>
+<select name="sem">
+<option value="">Select Semester</option>
+<option>Semester 1</option>
+<option>Semester 2</option>
+<option>Semester 3</option>
+<option>Semester 4</option>
+<option>Semester 5</option>
+<option>Semester 6</option>
+</select><br>
+<label>Subjects:</label><br>
+<input type="checkbox" name="sub" value="BEE"> BEE
+<input type="checkbox" name="sub" value="PIC"> Programming in C
+<input type="checkbox" name="sub" value="WPD"> Web Page Designing
+<input type="checkbox" name="sub" value="AMS"> Applied Maths<br><br>
+<label>Daily Study Hours:</label><br>
+<input type="range" name="study" min="0" max="12"> 0 to 12 hrs<br>
+</fieldset>
+<fieldset>
+<legend>Feedback</legend>
+<label>Rate College:</label><br>
+<select name="rating">
+<option>Excellent</option>
+<option>Good</option>
+<option>Average</option>
+<option>Poor</option>
+</select><br>
+<label>Comments:</label><br>
+<textarea name="comments" rows="3" style="width:80%;border-radius:5px;padding:8px;"></textarea><br>
+</fieldset>
+<center>
+<button type="submit">Register</button>
+<button type="reset">Clear</button>
+</center>
+</form>
+</div>
+</body>
+</html>
